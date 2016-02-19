@@ -16,7 +16,7 @@ electron-osx-sign "$APP_PATH" --entitlements=path/to/my.default.plist --entitlem
 
 #### The Default 'mas.default.plist' file:
 
-This is the file that is used by `electron-osx-sign` by default. The easiest way to add entitlements is to simply customize this file by adding your additional entitlements. An example is provided below.
+This is the file that is used by `electron-osx-sign` by default. The easiest way to add entitlements is to simply customize this file by adding your additional entitlements.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
