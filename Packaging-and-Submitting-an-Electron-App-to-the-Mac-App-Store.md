@@ -67,7 +67,7 @@ electron-osx-sign "My App-mas-x64/My App.app" "My App-mas-x64/My App.app/Content
 
 ###### If you have any custom entitlements:
 
-If your app requires any custom entitlements such as file access, network access, etc then you must create your own parent.plist and child.plist entitlement files. You then specify the path to those plist files. The "parent" is the entitlement used to sign the entire app bundle. The "child" is the entitlement used to sign the frameworks and binaries inside the bundle:
+If your app requires any custom entitlements such as file access, network access, etc then you must create your own parent.plist and child.plist entitlement files. You then specify the path to those plist files. The "parent" is the entitlement used to sign the entire app bundle. The "child" is the entitlement used to sign the frameworks and binaries inside the bundle. Additional information about entitlements and the plist files is available on the page [Entitlement Files for Mac App Store](https://github.com/sethlu/electron-osx-sign/wiki/Entitlement-Files-for-Mac-App-Store).
 
 ```
 electron-osx-sign "My App-mas-x64/My App.app" --entitlements=path/to/parent.plist --entitlements-inherit=path/to/child.plist --verbose
