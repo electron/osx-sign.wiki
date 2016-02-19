@@ -1,31 +1,3 @@
-## Electron Mac App Store Walk-Through
-
-Submitting an Electron application to the Mac App Store (MAS) has been made as simple as possible using three packaging tools: [electron-packager](https://github.com/maxogden/electron-packager), [electron-osx-sign](https://github.com/sethlu/electron-osx-sign) and electron-osx-flat (included with electron-osx-sign). 
-
-[sethlu's fork of electron-packager](https://github.com/sethlu/electron-packager) greatly simplifies the process because it downloads the necessary "MAS Build" of Electron instead of having to obtain and override your system-installed version. This fork is [expected to be merged](https://github.com/maxogden/electron-packager/pull/223) soon into the main distribution any day, but at the moment you must explicitly install the fork.
-
-#### Prerequisites
-
-* You must be a registered member of the App [Apple Developer Program](https://developer.apple.com/).
-* You must have [XCode](https://developer.apple.com/xcode/) installed.
-* You must create an OSX app on [iTunes Connect](https://itunesconnect.apple.com). For this walkthrough we will use the name "My App" as the application name.
-* You must give your app a unique Bundle Id. For this walkthrough, we will use the Bundle ID "com.mysite.myapp"
-* You must give your app a Version Number. For this walkthrough, we will use the Version Number "1.0.0"
-* An icon file named "Icon.icns" somewhere in your source path. The Apple utility [iconutil](https://developer.apple.com/library/mac/documentation/GraphicsAnimation/Conceptual/HighResolutionOSX/Optimizing/Optimizing.html) can be used to create the icon files for OSX applications.
-* In the Developer Member Center you must create two Production/Distribution Certificates. The first is a `Production > Mac App Store > Mac App Distribution` certificate. The second is a `Production > Mac App Store > Mac Installer Distribution` certificate. After you create these two certifications, download them and double-click them so that they are installed in your Keychain.
-
-#### Install The Tools
-
-We will be installing these tools globally (-g). You may install them locally for your project however if you do you may need to adjust paths.
-
-```
-# install sethlu's fork of electron-packager 
-npm install https://github.com/sethlu/electron-packager/tarball/master -g
-
-# the official dist of electron-osx-sign is ok
-npm install electron-osx-sign -g
-```
-
 #### Build The MAS App
 
 The first step is to compile your application into an .app bundle. Notice that the --platform which you would normally expect to be "darwin" is instead "mas" to indicate this build is for the Mac App Store. Currenly only sethlu's fork supports the mas platform. The difference is that MAS builds ommit certain libraries and private API calls that will cause the electron app to be rejected.
