@@ -37,14 +37,6 @@ If your app includes any additional binary files (command-line applications for 
 electron-osx-sign "My App-mas-x64/My App.app" "My App-mas-x64/My App.app/Contents/Resources/app/bin/mybinary" --verbose
 ```
 
-###### If you have any custom entitlements:
-
-If your app requires any custom entitlements such as file access, network access, etc then you must create your own parent.plist and child.plist entitlement files. You then specify the path to those plist files. The "parent" is the entitlement used to sign the entire app bundle. The "child" is the entitlement used to sign the frameworks and binaries inside the bundle. Additional information about entitlements and the plist files is available on the page [Entitlement Files for Mac App Store](https://github.com/sethlu/electron-osx-sign/wiki/Entitlement-Files-for-Mac-App-Store).
-
-```
-electron-osx-sign "My App-mas-x64/My App.app" --entitlements=path/to/parent.plist --entitlements-inherit=path/to/child.plist --verbose
-```
-
 ###### If you have multiple developer identities in your keychain:
 
 electron-osx-sign searches your keychain for the first signing certificates that it can locate. If you have multiple certificates then it may not know which cert you want to use for signing and you need to explicitly provide the name:
