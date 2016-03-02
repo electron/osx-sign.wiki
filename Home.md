@@ -1,4 +1,4 @@
-Welcome to the electron-osx-sign wiki!
+Welcome to the `electron-osx-sign` wiki!
 
 #### Drafting Articles (ordered)
 
