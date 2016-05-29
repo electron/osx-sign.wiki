@@ -1,0 +1,1 @@
+NB: Please check the *last edit time* to ensure if the demo scripts on this page are still supported by any of the modules here mentioned. Please open an issue at `electron-osx-sign` if any stops working or needs updating; your support is very much appreciated!
