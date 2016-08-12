@@ -5,7 +5,7 @@ The first step is to compile your application into an .app bundle. Notice that t
 Open terminal and CD to your application source directory. Run the following command:
 
 ```
-electron-packager . "My App" --app-bundle-id=com.mysite.myapp --helper-bundle-id=com.mysite.myapp.helper --app-version=1.0.0 --build-version=1.0.100 --platform=mas --arch=x64 --version=0.36.7 --ignore="node_modules/electron-*" --icon=path/to/your/Icon.icns --overwrite
+electron-packager . "My App" --app-bundle-id=com.mysite.myapp --helper-bundle-id=com.mysite.myapp.helper --app-version=1.0.0 --build-version=1.0.100 --platform=mas --arch=x64 --version=0.36.7 --icon=path/to/your/Icon.icns --overwrite
 ```
 
 ###### Parameter Details:
