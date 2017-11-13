@@ -1,6 +1,6 @@
 * **Signature too large to embed**
 
-  Manually sign the app bundle, providing `--signature-size`. This issue may be addressed in a future release of `electron-osx-sign`. ([electron-builder#1834](https://github.com/electron-userland/electron-builder/issues/1834#issuecomment-341165451))
+  Manually sign the app bundle, providing `--signature-size` to `codesign`. This issue may be addressed in a future release of `electron-osx-sign`. ([electron-builder#1834](https://github.com/electron-userland/electron-builder/issues/1834#issuecomment-341165451))
 
 * **Nested code is modified or invalid**
 
