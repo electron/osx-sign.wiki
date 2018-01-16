@@ -6,6 +6,10 @@
 
   Make sure the signing identity is not set to *always trust* in Keychain Access. ([#131](https://github.com/electron-userland/electron-osx-sign/issues/131#issuecomment-293936786))
 
+* **No such file or directory when verifying signed app bundle**
+
+  Provide `--no-strict` to avoid applying additional restrictions when validating code. ([#161](https://github.com/electron-userland/electron-osx-sign/issues/161))
+
 #### iTunes Connect Mac App Store Submission
 
 * **The executable could not be re-signed for submission to the App Store**
